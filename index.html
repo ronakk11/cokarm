@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+</head>
+
+<body>
+    <header>
+        <nav>
+            <div class="logo-section">
+                <img src="assests/logo.png" alt="CoKarm Logo" class="logo-img">
+                <div class="brand-name">CoKarm.</div>
+            </div>
+
+            <!-- Desktop Menu -->
+            <ul class="nav-links">
+                <li><a href="#">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#whyUS">Why CoKarm. ?</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+            <!-- Hamburger for mobile -->
+            <div class="hamburger" onclick="toggleMenu()">&#9776;</div>
+        </nav>
+
+        <!-- Mobile Menu -->
+        <ul class="nav-links mobile-menu" id="mobileMenu">
+            <li><a href="#">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#whyUS">Why CoKarm. ?</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </header>
+    <main id="home">
+        <section class="firstSection">
+            <div class="headline">
+                <h1>CoKarm.</h1> <br>
+                <h3>Where Ideas meet Actions.</h3>
+
+
+            </div>
+        </section>
+        <hr style="border: none; background-color: #8a94d3; height: 1.2px; margin: 40px 84px ;">
+        <section class="about-section" id="about">
+            <div class="about-container">
+                <div class="about-text">
+                    <h2>About Us</h2>
+                    <p>
+                        At <strong style="color: rgb(170, 107, 228);">CoKarm.</strong>, we believe that every idea
+                        deserves a platform and every action
+                        begins with collaboration. Born from a vision to bridge the gap between thinkers and doers,
+                        CoKarm is more than just a community—it's a movement. Our journey started with the realization
+                        that while great ideas are born every day, many fade away due to lack of support, direction, or
+                        a like-minded ecosystem. That’s where we come in. We are building a network where innovators,
+                        creators, entrepreneurs, and visionaries can come together, share their knowledge, mentor each
+                        other, and transform possibilities into realities.
+                        <br><br>
+                        Our platform nurtures creativity, supports ideation, and encourages action. We aim to eliminate
+                        the roadblocks individuals face when trying to bring their thoughts to life—whether it's a lack
+                        of team, technical skills, funds, or visibility. CoKarm provides a collaborative space to
+                        brainstorm, partner, and grow together. With regular events, project showcases, mentoring
+                        circles, and startup-building resources, we strive to cultivate a thriving environment for
+                        innovation.
+                        <br><br>
+                        As we gear up to become fully functional, we welcome every dreamer and doer to become part of
+                        this unique mission. Together, let’s build a future where no idea goes unnoticed, and every
+                        action finds its force. This is CoKarm. This is where ideas meet actions—and evolve into impact.
+                    </p>
+                </div>
+        </section>
+        <hr style="border: none; background-color: #8a94d3; height: 1.2px; margin: 40px 84px ;">
+
+        <section class="flowchart-section" id="whyUS">
+            <h1 class="flowchart-title">How CoKarm. Helps You Reach Your Goals</h1>
+            <div class="flowchart-wrapper">
+
+                <div class="flowchart-container">
+                    <div class="flowchart-box"><i class="fas fa-users"></i> Join the CoKarm Community</div>
+                    <div class="flowchart-box"><i class="fas fa-cogs"></i> Choose the Right Service</div>
+                    <div class="flowchart-box"><i class="fas fa-chalkboard-teacher"></i> Attend Weekly Workshops &
+                        Events</div>
+                    <div class="flowchart-box"><i class="fas fa-handshake"></i> Connect & Collaborate</div>
+                    <div class="flowchart-box"><i class="fas fa-user-tie"></i> Get Guidance</div>
+                    <div class="flowchart-box"><i class="fas fa-chart-line"></i> Track Progress</div>
+                    <div class="flowchart-box"><i class="fas fa-briefcase"></i> Secure Internships & PPOs</div>
+                    <div class="flowchart-box"><i class="fas fa-rocket"></i> Launch Your Product or Career
+                    </div>
+                </div>
+
+
+            </div>
+        </section>
+        <hr style="border: none; background-color: #8a94d3; height: 1.2px; margin: 40px 84px ;">
+
+        <section class="services" id="services">
+            <h2 class="services-heading">Our Services</h2>
+            <div class="services-grid">
+                <div class="service-box" onclick="showDetails('coworking')">
+                    <h3><i class="fas fa-people-arrows"></i> Co-working</h3>
+                </div>
+                <div class="service-box" onclick="showDetails('startup')">
+                    <h3><i class="fas fa-rocket"></i> Startup Help</h3>
+                </div>
+                <div class="service-box" onclick="showDetails('registration')">
+                    <h3><i class="fas fa-file-signature"></i> Company Registration</h3>
+                </div>
+                <div class="service-box" onclick="showDetails('freelance')">
+                    <h3><i class="fas fa-laptop-code"></i> Freelance Support</h3>
+                </div>
+                <div class="service-box" onclick="showDetails('workshops')">
+                    <h3><i class="fas fa-chalkboard-teacher"></i> Weekly Workshops</h3>
+                </div>
+                <div class="service-box" onclick="showDetails('brainstorm')">
+                    <h3><i class="fas fa-lightbulb"></i> Brainstorm Rooms</h3>
+                </div>
+                <div class="service-box" onclick="showDetails('events')">
+                    <h3><i class="fas fa-users"></i> Community Events</h3>
+                </div>
+                <div class="service-box" onclick="showDetails('internships')">
+                    <h3><i class="fas fa-briefcase"></i> Internships & PPOs</h3>
+                </div>
+            </div>
+
+
+            <!-- Popup -->
+            <div class="service-popup" id="servicePopup">
+                <div class="popup-content">
+                    <span class="close-btn" onclick="closePopup()">&times;</span>
+                    <h3 id="popupTitle"></h3>
+                    <p id="popupDescription"></p>
+                </div>
+            </div>
+        </section>
+        <hr style="border: none; background-color: #8a94d3; height: 1.2px; margin: 40px 84px ;">
+
+        <section>
+            <div class="form-wrapper">
+                <div class="form-container" id="contact">
+                    <h2 style="font-size: 30px;">Register Now !</h2>
+
+                    <form id="registrationForm">
+                        <label>Name</label>
+                        <input name="name" type="text" required />
+
+                        <label>Email</label>
+                        <input name="email" type="email" required />
+
+                        <label>Phone</label>
+                        <input name="phone" type="tel" />
+
+                        <label>Age</label>
+                        <input name="age" type="number" min="1" max="150" />
+
+                        <label>Gender</label>
+                        <select name="gender">
+                            <option value="Other">Other</option>
+                            <option value="Male">Male</option>
+                            <option value="Female">Female</option>
+                        </select>
+
+                        <label>Profession</label>
+                        <input name="profession" type="text" />
+
+                        <label>Field of Interest</label>
+                        <input name="interest" type="text" />
+
+                        <label>City</label>
+                        <input name="city" type="text" />
+
+                        <label>State</label>
+                        <input name="state" type="text" />
+
+                        <button type="submit">Register</button>
+                    </form>
+
+                    <p id="status" class="status"></p>
+                </div>
+            </div>
+        </section>
+        <hr style="border: none; background-color: #8a94d3; height: 1.2px; margin: 40px 84px ;">
+
+        <footer>
+            <section class="footer">
+                <div class="footer-container">
+
+                    <!-- Company Info -->
+                    <div class="footer-about">
+                        <h2>CoKarm.</h2>
+                        <p class="tagline">Where Ideas Meet Actions.</p>
+
+                    </div>
+
+                    <!-- Quick Links -->
+                    <div class="footer-links">
+                        <h4>Quick Links</h4>
+                        <ul>
+                            <li><a href="#">Home</a></li>
+                            <li><a href="#about">About</a></li>
+                            <li><a href="#whyUS">Why CoKarm. ?</a></li>
+                            <li><a href="#services">Services</a></li>
+                            <li><a href="#contact">Contact</a></li>
+                        </ul>
+                    </div>
+
+                    <!-- Contact Info -->
+                    <div class="footer-contact">
+                        <h4>Contact Us</h4>
+                        <p>📞 +91 88302 06131</p>
+                        <p>📞 +91 99756 64993</p>
+                        <p>✉️ <a href="mailto:cokarm.reach@gmail.com">cokarm.reach@gmail.com</a></p>
+                        <p>🌐 <a href="https://cokarm.in" target="_blank">www.cokarm.in</a></p>
+                    </div>
+
+                    <!-- Social Media -->
+                    <div class="footer-social">
+                        <h4>Follow Us</h4>
+                        <div class="social-icons">
+                            <a href="#"><i class="fab fa-instagram"></i></a>
+                            <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                            <a href="#"><i class="fab fa-x-twitter"></i></a>
+                        </div>
+                    </div>
+
+                </div>
+
+                <!-- Footer Bottom -->
+                <div class="footer-bottom">
+                    <p>&copy; 2025 CoKarm. All rights reserved.</p>
+                </div>
+            </section>
+        </footer>
+        <script src="script.js"></script>
+
+
+</body>
+
+</html>
